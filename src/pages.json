@@ -20,7 +20,7 @@
     {
       "path": "pages/contribute/contribute",
       "style": {
-        "navigationBarTitleText": "投稿"
+        "navigationBarTitleText": "购物车"
       }
     },
     {
@@ -68,7 +68,7 @@
         "selectedIconPath": "static/tabs/home_selected.png"
       },
       {
-        "text": "投稿",
+        "text": "购物车",
         "pagePath": "pages/contribute/contribute",
         "iconPath": "static/tabs/contribute_default.png",
         "selectedIconPath": "static/tabs/contribute_selected.png"

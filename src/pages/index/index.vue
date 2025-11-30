@@ -3,7 +3,6 @@
     <CustomNavbar />
     <Notice :noticeList="indexData.notice" />
     <Swiper :swiperList="indexData.swiper" />
-    <Panel />
   </view>
 </template>
 <script setup>
